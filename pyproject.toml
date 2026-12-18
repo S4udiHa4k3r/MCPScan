@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpscan"
+version = "0.1.0"
+description = "Security scanner that grades MCP servers, tool listings and client configs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "S4udiHa4k3r" }]
+keywords = ["mcp", "ai-agents", "security", "tool-poisoning", "llm-security", "sarif"]
+
+[project.urls]
+Homepage = "https://github.com/S4udiHa4k3r/MCPScan"
+
+[project.scripts]
+mcpscan = "mcpscan.cli:main"
+
+[tool.setuptools]
+packages = ["mcpscan"]
